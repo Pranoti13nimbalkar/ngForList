@@ -1,0 +1,85 @@
+
+
+<h2 class="text-primary fw-bold">1).Skills List</h2>
+<ul class="list-group">
+    <li class="list-group-item" *ngFor="let skill of skills">
+        {{skill}}
+    </li>
+</ul>
+<hr>
+
+<h2 class="text-secondary fw-bold">2).Cities  List</h2>
+<ul class="list-group">
+    <li class="list-group-item" *ngFor="let city of cities">
+        {{city}}
+    </li>
+</ul>
+<hr>
+
+
+<h2 class="text-success fw-bold">3).Courses  List</h2>
+<ul class="list-group">
+    <li class="list-group-item" *ngFor="let course of courses">
+        {{course}}
+    </li>
+</ul>
+<hr>
+
+<h2 class="text-info fw-bold">4).Hobbies List</h2>
+<ul class="list-group">
+    <li class="list-group-item" *ngFor="let hobby of hobbies">
+        {{hobby}}
+    </li>
+</ul>
+<hr>
+
+<h2 class="text-danger fw-bold">5).Users List</h2>
+<ul class="list-group">
+    <li class="list-group-item" *ngFor="let user of users">
+        {{user.id}} - {{user.name}}
+    </li>
+</ul>
+<hr>
+ 
+<h2 class="text-warning fw-bold">6).Employees  List</h2>
+<ul class="list-group">
+    <li class="list-group-item" *ngFor="let employee of employees">
+        {{employee.id}} - {{employee.empName}} ({{employee.dept}})
+    </li>
+</ul>
+<hr>
+
+<h2 class="text-secondary fw-bold">7).Orders  List</h2>
+<ul class="list-group">
+    <li class="list-group-item" *ngFor="let order of orders" 
+    [ngClass]="{'text-success': order.status === 'Delivered',
+    'text-warning': order.status === 'Pending'}">
+    Order {{order.status}}
+    </li>
+</ul>
+<hr>
+
+<h2 class="text-info fw-bold">8).Colors  List</h2>
+<ul class="list-group">
+    <li class="list-group-item" *ngFor="let color of colors">
+        {{color}}
+    </li>
+</ul>
+<hr>
+
+<h2 class="text-dark fw-bold">9).Degrees  List</h2>
+<ul class="list-group">
+    <li class="list-group-item" *ngFor="let degree of degrees">
+        {{degree}}
+    </li>
+</ul>
+<hr>
+
+<h2 class="text-secondary fw-bold">10).Countries  List</h2>
+<ul class="list-group">
+    <li class="list-group-item" *ngFor="let country of countries">
+        {{country}}
+    </li>
+</ul>
+<hr>
+
